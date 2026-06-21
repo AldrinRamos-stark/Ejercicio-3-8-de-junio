@@ -1,0 +1,125 @@
+body{
+    font-family: 'Inter', sans-serif;
+    background-color: #F1F5F9;
+    line-height: 1.5;
+}
+#header-sistema{
+    background-color: #1E293B;
+    color: #FFFFFF;
+    text-align: center;
+}
+#header-sistema h1{
+    text-align: center;
+    font-size: 2.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.nodo-red{
+    font-family: 'Fira Code', serif;
+    color: #22C55E;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 700;
+}
+.barra-navegacion{
+    list-style: none;
+}
+.barra-navegacion a{
+    text-decoration: none;
+    color: #EAB308;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+.seccion-bloque h2{
+    color: #1E3A8A;
+    text-transform: capitalize;
+}
+.resume-autor{
+    font-style: italic;
+    text-align: right;
+    color: #64748B;
+}
+figcaption{
+    text-align: left;
+    font-size: 0.85rem;
+    text-transform: lowercase;
+}
+.terminal-codigo{
+    font-family: 'Fira Code', serif;
+    background-color: #000000;
+    color: #06B6D4;
+    font-weight: 700;
+}
+.alerta-texto{
+    color: #DC2626;
+    text-decoration: underline;
+}
+.tabla-monitoreo{
+    width: 100%;
+    border-collapse: collapse;
+}
+.tabla-monitoreo th{
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    text-transform: uppercase;
+}
+.tabla-monitoreo td{
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+.tabla-monitoreo tfoot{
+    background-color: #CBD5E1;
+    font-weight: bold ;
+    text-align: right;
+}
+.nodo-activo{
+    color: #16A34A;
+    font-weight: bold;
+}
+.nodo-critico{
+    color: #B91C1C;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+input[type="text"], input[type="email"], textarea{
+    background-color: #F8FAFC;
+    color: #000000;
+    font-size: 1rem;
+}
+legend{
+    color: #475569;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+button[type="submit"]{
+    background-color: #2563EB;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+button[type="reset"]{
+    background-color: transparent;
+    color: #334155;
+    text-transform: lowercase;
+    text-decoration: underline;
+}
+#barra-lateral-recursos ul{
+    line-height: 1.8;
+}
+#barra-lateral-recursos a{
+    color: #000000;
+    text-decoration: none;
+}
+#barra-lateral-recursos a[target="_blank"]{
+    color: #EA580C;
+    text-decoration: underline;
+    font-weight: bold;
+}
+footer{
+    background-color: #0F172A;
+    color: #FFFFFF;
+    text-align: center;
+    font-size: 0.9rem;
+}
